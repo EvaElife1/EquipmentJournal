@@ -460,7 +460,7 @@ private fun EquipmentForm(
         )
 
         OutlinedTextField(
-            value = name,
+            value =  name,
             onValueChange = { name = it },
             modifier = Modifier.fillMaxWidth(),
             label = { Text("Название *") },
